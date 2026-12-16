@@ -1,32 +1,33 @@
 {
  "meta": {
-  "derniere_maj": "2026-12-16T01:43:13+00:00",
-  "total": 603,
+  "derniere_maj": "2026-12-16T16:28:08+00:00",
+  "total": 607,
   "loyer_plafond_collecte": 1400,
   "par_source": {
-   "immoweb": 604
+   "immoweb": 611
   },
   "par_ville": {
-   "Liège": 408,
-   "Seraing": 46,
+   "Liège": 410,
+   "Seraing": 47,
    "Angleur": 16,
    "Ans": 15,
    "Embourg": 13,
    "Herstal": 12,
+   "Saint-Nicolas": 10,
    "Chaudfontaine": 9,
    "Esneux": 9,
-   "Saint-Nicolas": 8,
    "Ougrée": 7,
    "Luik": 6,
    "Tilff": 6,
    "Oupeye": 5,
    "Grâce-Hollogne": 5,
+   "Fléron": 4,
    "Trooz": 4,
-   "Fléron": 3,
    "Alleur": 3,
    "Montegnée": 3,
    "Jemeppe-Sur-Meuse": 3,
    "Bressoux": 3,
+   "Jupille-sur-Meuse": 2,
    "Romsée": 2,
    "Plainevaux": 2,
    "Beaufays": 2,
@@ -34,7 +35,6 @@
    "Neuville-En-Condroz": 1,
    "Hermée": 1,
    "Vottem": 1,
-   "Jupille-sur-Meuse": 1,
    "Voroux-Lez-Liers": 1,
    "Sart-Tilman": 1,
    "Boncelles": 1,
@@ -44,10 +44,314 @@
    "Vaux-Sous-Olne": 1,
    "Glain": 1
   },
-  "avec_position": 584,
-  "colocations": 83
+  "avec_position": 591,
+  "colocations": 84
  },
  "listings": [
+  {
+   "uid": "immoweb:09ad70d9cf53",
+   "source": "immoweb",
+   "titre": "Triplex à louer à Romsée",
+   "url": "https://www.immoweb.be/fr/annonce/22070036",
+   "loyer": 670.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 67,
+   "pieces": null,
+   "chambres": 1,
+   "type_bien": "triplex",
+   "ville": "Fléron",
+   "code_postal": "4624",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue Roosevelt 197",
+   "lat": 50.6055399,
+   "lon": 5.6555322,
+   "etage": 0,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "Wuidard Immo",
+   "pro": true,
+   "eur_m2": 10.0,
+   "vu_le": "2026-12-16T16:28:07+00:00",
+   "vu_le_premier": "2026-12-16T16:28:07+00:00"
+  },
+  {
+   "uid": "immoweb:af6bb9380e67",
+   "source": "immoweb",
+   "titre": "À louer - Appartement 3 ch. entièrement meublé",
+   "url": "https://www.immoweb.be/fr/annonce/22068654",
+   "loyer": 1125.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 70,
+   "pieces": null,
+   "chambres": 3,
+   "type_bien": "apartment",
+   "ville": "Saint-Nicolas",
+   "code_postal": "4420",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue Léon Claessens 13",
+   "lat": 50.6485293,
+   "lon": 5.5146799,
+   "etage": 0,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "IMMO28 BY CIM IMMOBILIER",
+   "pro": true,
+   "eur_m2": 16.07,
+   "vu_le": "2026-12-16T16:27:59+00:00",
+   "vu_le_premier": "2026-12-16T16:27:59+00:00"
+  },
+  {
+   "uid": "immoweb:e9d4eb88b274",
+   "source": "immoweb",
+   "titre": "À louer - Appartement 2 ch. à l'entrée de Grâce-Hollogne",
+   "url": "https://www.immoweb.be/fr/annonce/22068650",
+   "loyer": 1195.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 113,
+   "pieces": null,
+   "chambres": 2,
+   "type_bien": "apartment",
+   "ville": "Saint-Nicolas",
+   "code_postal": "4420",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Chaussée Roosevelt 306",
+   "lat": 50.64823939999999,
+   "lon": 5.514486199999999,
+   "etage": 2,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "IMMO28 BY CIM IMMOBILIER",
+   "pro": true,
+   "eur_m2": 10.58,
+   "vu_le": "2026-12-16T16:27:59+00:00",
+   "vu_le_premier": "2026-12-16T16:27:59+00:00"
+  },
+  {
+   "uid": "immoweb:78b03408a355",
+   "source": "immoweb",
+   "titre": "Appartement de charme à l’esprit loft",
+   "url": "https://www.immoweb.be/fr/annonce/22069348",
+   "loyer": 920.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 73,
+   "pieces": null,
+   "chambres": 2,
+   "type_bien": "apartment",
+   "ville": "Liège",
+   "code_postal": "4020",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue de la Liberté 11",
+   "lat": 50.6402596,
+   "lon": 5.5857473,
+   "etage": 1,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "Immo-9",
+   "pro": true,
+   "eur_m2": 12.6,
+   "vu_le": "2026-12-16T16:27:50+00:00",
+   "vu_le_premier": "2026-12-16T16:27:50+00:00"
+  },
+  {
+   "uid": "immoweb:a47d42a40b44",
+   "source": "immoweb",
+   "titre": "BELLE MAISON DE 90M² AVEC  DEUX CHAMBRES",
+   "url": "https://www.immoweb.be/fr/annonce/22019095",
+   "loyer": 675.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 116,
+   "pieces": null,
+   "chambres": 2,
+   "type_bien": "house",
+   "ville": "Jupille-sur-Meuse",
+   "code_postal": "4020",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue Charlemagne 60",
+   "lat": 50.6456398,
+   "lon": 5.6319178,
+   "etage": null,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "I.D.T sprl",
+   "pro": true,
+   "eur_m2": 5.82,
+   "vu_le": "2026-12-16T16:27:50+00:00",
+   "vu_le_premier": "2026-12-16T16:27:50+00:00"
+  },
+  {
+   "uid": "immoweb:81037532ffab",
+   "source": "immoweb",
+   "titre": "Quartier Amercœur, appart. rénové 1 ch+park.",
+   "url": "https://www.immoweb.be/fr/annonce/22068436",
+   "loyer": 700.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 61,
+   "pieces": null,
+   "chambres": 1,
+   "type_bien": "apartment",
+   "ville": "Liège",
+   "code_postal": "4020",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "rue Frédéric Nyst 32",
+   "lat": 50.6367176,
+   "lon": 5.591812699999999,
+   "etage": 3,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "DOR & BLEUS Immobilier",
+   "pro": true,
+   "eur_m2": 11.48,
+   "vu_le": "2026-12-16T16:27:50+00:00",
+   "vu_le_premier": "2026-12-16T16:27:50+00:00"
+  },
+  {
+   "uid": "immoweb:08bf7aac4034",
+   "source": "immoweb",
+   "titre": "Apartment — Seraing",
+   "url": "https://www.immoweb.be/fr/annonce/22066280",
+   "loyer": 700.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 56,
+   "pieces": null,
+   "chambres": 1,
+   "type_bien": "apartment",
+   "ville": "Seraing",
+   "code_postal": "4101",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue de la Station 73",
+   "lat": 50.6159302,
+   "lon": 5.4993813,
+   "etage": 0,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "MBA Immo",
+   "pro": true,
+   "eur_m2": 12.5,
+   "vu_le": "2026-12-16T16:27:41+00:00",
+   "vu_le_premier": "2026-12-16T16:27:41+00:00"
+  },
+  {
+   "uid": "immoweb:4e8a6fb34448",
+   "source": "immoweb",
+   "titre": "Appartement 1 chambre à louer 4000 Liege",
+   "url": "https://www.immoweb.be/fr/annonce/22069709",
+   "loyer": 600.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 49,
+   "pieces": null,
+   "chambres": 1,
+   "type_bien": "apartment",
+   "ville": "Liège",
+   "code_postal": "4000",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue Dossin 43",
+   "lat": 50.6225204,
+   "lon": 5.5705643,
+   "etage": 2,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": true,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "Leroi-immo",
+   "pro": true,
+   "eur_m2": null,
+   "vu_le": "2026-12-16T16:27:59+00:00",
+   "vu_le_premier": "2026-12-16T16:27:31+00:00"
+  },
   {
    "uid": "immoweb:066ad043fb65",
    "source": "immoweb",
@@ -83,7 +387,7 @@
    "contact": "Honesty Liege - 7 bureaux proches de chez vous",
    "pro": true,
    "eur_m2": 9.95,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-16T01:43:12+00:00"
   },
   {
@@ -121,7 +425,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 13.44,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-16T01:43:12+00:00"
   },
   {
@@ -159,7 +463,7 @@
    "contact": "TWINS-IMMO",
    "pro": true,
    "eur_m2": 12.2,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-16T01:42:54+00:00"
   },
   {
@@ -197,7 +501,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-16T01:42:38+00:00"
   },
   {
@@ -235,7 +539,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 9.5,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-16T01:42:27+00:00"
   },
   {
@@ -273,7 +577,7 @@
    "contact": "DOR & BLEUS Immobilier",
    "pro": true,
    "eur_m2": 9.52,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-16T01:42:27+00:00"
   },
   {
@@ -311,7 +615,7 @@
    "contact": "Cosy Immobilier",
    "pro": true,
    "eur_m2": 10.26,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-14T23:49:16+00:00"
   },
   {
@@ -387,7 +691,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 9.47,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-14T23:49:05+00:00"
   },
   {
@@ -425,7 +729,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": 9.85,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-14T23:49:05+00:00"
   },
   {
@@ -463,7 +767,7 @@
    "contact": "ELISSA Agence Immobilière",
    "pro": true,
    "eur_m2": 14.77,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-14T23:49:05+00:00"
   },
   {
@@ -501,7 +805,7 @@
    "contact": "Immobilière Bertrand Huy",
    "pro": true,
    "eur_m2": 10.0,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -539,7 +843,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -577,7 +881,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -615,7 +919,7 @@
    "contact": "Logéa Immobilière",
    "pro": true,
    "eur_m2": 8.65,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -691,7 +995,7 @@
    "contact": "Groupe CADimmo",
    "pro": true,
    "eur_m2": 10.21,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-12T21:13:22+00:00"
   },
   {
@@ -729,7 +1033,7 @@
    "contact": "Actibel",
    "pro": true,
    "eur_m2": 8.67,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-11T22:37:35+00:00"
   },
   {
@@ -805,7 +1109,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 7.71,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-11T22:37:21+00:00"
   },
   {
@@ -881,7 +1185,7 @@
    "contact": "Immobilière Bertholome",
    "pro": true,
    "eur_m2": 14.79,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-11T22:37:15+00:00"
   },
   {
@@ -919,7 +1223,7 @@
    "contact": "IMMOMIX",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-11T22:37:15+00:00"
   },
   {
@@ -957,7 +1261,7 @@
    "contact": "We Invest Sud-Luxembourg",
    "pro": true,
    "eur_m2": 10.67,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-11T22:37:14+00:00"
   },
   {
@@ -995,7 +1299,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 14.67,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-11T22:37:14+00:00"
   },
   {
@@ -1033,7 +1337,7 @@
    "contact": "HORIZON GROUPE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-11T22:37:14+00:00"
   },
   {
@@ -1071,7 +1375,7 @@
    "contact": "Saphir Invest SRL",
    "pro": true,
    "eur_m2": 6.94,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-10T21:36:54+00:00"
   },
   {
@@ -1109,7 +1413,7 @@
    "contact": "Upstate - Réseau Immobilier",
    "pro": true,
    "eur_m2": 5.39,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-10T21:34:48+00:00"
   },
   {
@@ -1147,7 +1451,7 @@
    "contact": "Mauro Immobilier",
    "pro": true,
    "eur_m2": 10.36,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-10T21:34:48+00:00"
   },
   {
@@ -1185,7 +1489,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 9.77,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-10T21:34:48+00:00"
   },
   {
@@ -1223,7 +1527,7 @@
    "contact": "Location & Gestion",
    "pro": true,
    "eur_m2": 16.67,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-09T19:36:59+00:00"
   },
   {
@@ -1261,7 +1565,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": 9.88,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-09T19:36:53+00:00"
   },
   {
@@ -1299,7 +1603,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 13.41,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-09T19:36:53+00:00"
   },
   {
@@ -1337,7 +1641,7 @@
    "contact": "ECO-IMMO",
    "pro": true,
    "eur_m2": 11.0,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-12-09T19:36:53+00:00"
   },
   {
@@ -1413,7 +1717,7 @@
    "contact": "La Signature - Rocourt et Embourg",
    "pro": true,
    "eur_m2": 7.0,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-08T17:24:23+00:00"
   },
   {
@@ -1489,7 +1793,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 11.67,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-07T17:49:46+00:00"
   },
   {
@@ -1527,7 +1831,7 @@
    "contact": "Roufosse Immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-07T17:49:37+00:00"
   },
   {
@@ -1565,7 +1869,7 @@
    "contact": "Leroi-immo",
    "pro": true,
    "eur_m2": 16.67,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-07T17:49:15+00:00"
   },
   {
@@ -1603,7 +1907,7 @@
    "contact": "Bel'invest",
    "pro": true,
    "eur_m2": 9.52,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-07T17:49:15+00:00"
   },
   {
@@ -1717,7 +2021,7 @@
    "contact": "Wuidard Immo",
    "pro": true,
    "eur_m2": 10.14,
-   "vu_le": "2026-12-14T23:49:17+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-07T17:49:09+00:00"
   },
   {
@@ -1755,7 +2059,7 @@
    "contact": "ECO-IMMO",
    "pro": true,
    "eur_m2": 12.22,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-06T14:50:56+00:00"
   },
   {
@@ -1793,7 +2097,7 @@
    "contact": "SODIMO SA",
    "pro": true,
    "eur_m2": 6.97,
-   "vu_le": "2026-12-14T23:49:17+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-06T14:50:51+00:00"
   },
   {
@@ -1831,7 +2135,7 @@
    "contact": "Piette Immobilier",
    "pro": true,
    "eur_m2": 9.64,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-05T14:52:36+00:00"
   },
   {
@@ -1907,7 +2211,7 @@
    "contact": "Leroi-immo",
    "pro": true,
    "eur_m2": 13.95,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-05T14:52:14+00:00"
   },
   {
@@ -1983,7 +2287,7 @@
    "contact": "Bureau d'Affaires F. Lacroix sprl",
    "pro": true,
    "eur_m2": 13.64,
-   "vu_le": "2026-12-14T23:49:17+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-05T14:52:07+00:00"
   },
   {
@@ -2021,7 +2325,7 @@
    "contact": "IGG Immo",
    "pro": true,
    "eur_m2": 6.9,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-04T06:33:07+00:00"
   },
   {
@@ -2059,7 +2363,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-04T06:32:58+00:00"
   },
   {
@@ -2097,7 +2401,7 @@
    "contact": "Cosy Immobilier",
    "pro": true,
    "eur_m2": 6.57,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-04T06:32:40+00:00"
   },
   {
@@ -2135,7 +2439,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 7.5,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-04T06:32:30+00:00"
   },
   {
@@ -2173,7 +2477,7 @@
    "contact": "Carine Conti",
    "pro": true,
    "eur_m2": 12.75,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-04T06:32:28+00:00"
   },
   {
@@ -2249,7 +2553,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-12-03T05:52:02+00:00"
   },
   {
@@ -2287,7 +2591,7 @@
    "contact": "Mauro Immobilier",
    "pro": true,
    "eur_m2": 10.71,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-03T05:51:39+00:00"
   },
   {
@@ -2325,7 +2629,7 @@
    "contact": "Mauro Immobilier",
    "pro": true,
    "eur_m2": 9.04,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-03T05:51:39+00:00"
   },
   {
@@ -2363,7 +2667,7 @@
    "contact": "ELISSA Agence Immobilière",
    "pro": true,
    "eur_m2": 13.04,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-03T05:51:39+00:00"
   },
   {
@@ -2401,7 +2705,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-03T05:51:39+00:00"
   },
   {
@@ -2439,7 +2743,7 @@
    "contact": "5 sur 5 Immobilier",
    "pro": true,
    "eur_m2": 16.86,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-12-03T05:51:39+00:00"
   },
   {
@@ -2477,7 +2781,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-12-03T05:51:39+00:00"
   },
   {
@@ -2515,7 +2819,7 @@
    "contact": "IGG Immo",
    "pro": true,
    "eur_m2": 12.14,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-03T05:51:33+00:00"
   },
   {
@@ -2553,7 +2857,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": 7.01,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-03T05:51:33+00:00"
   },
   {
@@ -2629,7 +2933,7 @@
    "contact": "WAUCOMONT srl : Visé – Barchon",
    "pro": true,
    "eur_m2": 8.05,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-02T00:40:24+00:00"
   },
   {
@@ -2667,7 +2971,7 @@
    "contact": "Roufosse Immo",
    "pro": true,
    "eur_m2": 8.58,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-02T00:40:16+00:00"
   },
   {
@@ -2705,7 +3009,7 @@
    "contact": "Immobilière Stalport",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-02T00:40:15+00:00"
   },
   {
@@ -2743,7 +3047,7 @@
    "contact": "Immobilière Stalport",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-12-02T00:40:15+00:00"
   },
   {
@@ -2781,7 +3085,7 @@
    "contact": "OPTIMUM",
    "pro": true,
    "eur_m2": 10.0,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-12-02T00:40:11+00:00"
   },
   {
@@ -2819,7 +3123,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 12.04,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-12-02T00:40:11+00:00"
   },
   {
@@ -2857,7 +3161,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-12-02T00:40:11+00:00"
   },
   {
@@ -2895,7 +3199,7 @@
    "contact": "DOR & BLEUS Immobilier",
    "pro": true,
    "eur_m2": 10.16,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-12-02T00:40:11+00:00"
   },
   {
@@ -2933,7 +3237,7 @@
    "contact": "AG Immobilière S.R.L.",
    "pro": true,
    "eur_m2": 11.29,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-12-02T00:40:04+00:00"
   },
   {
@@ -3015,7 +3319,7 @@
   {
    "uid": "immoweb:1a67a1654fb0",
    "source": "immoweb",
-   "titre": "Appartement 1CH rénové dans le centre d'Embourg",
+   "titre": "OPTION / Appartement 1CH rénové dans le centre d'Embourg",
    "url": "https://www.immoweb.be/fr/annonce/22031485",
    "loyer": 630.0,
    "charges": null,
@@ -3047,7 +3351,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 19.09,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-12-02T00:40:03+00:00"
   },
   {
@@ -3199,7 +3503,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 10.87,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-11-30T17:42:18+00:00"
   },
   {
@@ -3237,7 +3541,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 9.23,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-11-30T17:42:12+00:00"
   },
   {
@@ -3275,7 +3579,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": 8.59,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-11-30T17:42:12+00:00"
   },
   {
@@ -3313,7 +3617,7 @@
    "contact": "CABINET PMI GROUP",
    "pro": true,
    "eur_m2": 13.33,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:27:53+00:00",
    "vu_le_premier": "2026-11-30T17:42:12+00:00"
   },
   {
@@ -3351,7 +3655,7 @@
    "contact": "SOGEFIM",
    "pro": true,
    "eur_m2": 13.17,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-30T17:42:12+00:00"
   },
   {
@@ -3389,7 +3693,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 10.71,
-   "vu_le": "2026-12-16T01:42:58+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-30T17:42:12+00:00"
   },
   {
@@ -3427,7 +3731,7 @@
    "contact": "ECO-IMMO",
    "pro": true,
    "eur_m2": 9.87,
-   "vu_le": "2026-12-16T01:42:58+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-30T17:42:12+00:00"
   },
   {
@@ -3503,7 +3807,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-28T14:42:30+00:00"
   },
   {
@@ -3541,7 +3845,7 @@
    "contact": "Franceschini Immobilière",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-11-27T15:46:59+00:00"
   },
   {
@@ -3579,7 +3883,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-27T15:46:47+00:00"
   },
   {
@@ -3655,7 +3959,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 12.5,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-27T15:46:40+00:00"
   },
   {
@@ -3731,7 +4035,7 @@
    "contact": "sprl Immo VSM",
    "pro": true,
    "eur_m2": 12.25,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-11-26T15:58:29+00:00"
   },
   {
@@ -3769,7 +4073,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-26T15:58:16+00:00"
   },
   {
@@ -3845,7 +4149,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 9.94,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-26T15:58:16+00:00"
   },
   {
@@ -3883,7 +4187,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 8.43,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-26T15:58:16+00:00"
   },
   {
@@ -3921,7 +4225,7 @@
    "contact": "PICARD immo",
    "pro": true,
    "eur_m2": 14.88,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-26T15:58:09+00:00"
   },
   {
@@ -3959,7 +4263,7 @@
    "contact": "SKYIMMO",
    "pro": true,
    "eur_m2": 15.08,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-26T15:58:09+00:00"
   },
   {
@@ -4073,7 +4377,7 @@
    "contact": "Upstate - Réseau Immobilier",
    "pro": true,
    "eur_m2": 20.79,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-25T16:24:07+00:00"
   },
   {
@@ -4149,7 +4453,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 11.45,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-25T16:23:54+00:00"
   },
   {
@@ -4339,7 +4643,7 @@
    "contact": "OPTIMUM",
    "pro": true,
    "eur_m2": 7.63,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-25T16:23:54+00:00"
   },
   {
@@ -4377,7 +4681,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:26+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-11-25T16:23:53+00:00"
   },
   {
@@ -4415,7 +4719,7 @@
    "contact": "Sokey",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-11-24T16:40:51+00:00"
   },
   {
@@ -4453,7 +4757,7 @@
    "contact": "Franceschini Immobilière",
    "pro": true,
    "eur_m2": 18.09,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-11-24T16:40:42+00:00"
   },
   {
@@ -4491,7 +4795,7 @@
    "contact": "Honesty Liege - 7 bureaux proches de chez vous",
    "pro": true,
    "eur_m2": 10.74,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-24T16:40:34+00:00"
   },
   {
@@ -4529,7 +4833,7 @@
    "contact": "AG Immobilière S.R.L.",
    "pro": true,
    "eur_m2": 14.89,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-24T16:40:29+00:00"
   },
   {
@@ -4567,7 +4871,7 @@
    "contact": "AG Immobilière S.R.L.",
    "pro": true,
    "eur_m2": 14.42,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-24T16:40:29+00:00"
   },
   {
@@ -4605,7 +4909,7 @@
    "contact": "AG Immobilière S.R.L.",
    "pro": true,
    "eur_m2": 15.74,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-24T16:40:29+00:00"
   },
   {
@@ -4643,7 +4947,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-24T16:40:23+00:00"
   },
   {
@@ -4719,7 +5023,7 @@
    "contact": "Dessy Immo",
    "pro": true,
    "eur_m2": 17.44,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-24T16:40:23+00:00"
   },
   {
@@ -4757,14 +5061,14 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 8.48,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-24T16:40:23+00:00"
   },
   {
-   "uid": "immoweb:ccf06eb113db",
+   "uid": "immoweb:33024e0ea364",
    "source": "immoweb",
-   "titre": "Appartement 1 chambre entièrement rénové à louer à Liège",
-   "url": "https://www.immoweb.be/fr/annonce/22058332",
+   "titre": "Appartement 1 chambre entièrement rénové avec balcon - Liège",
+   "url": "https://www.immoweb.be/fr/annonce/22013752",
    "loyer": 725.0,
    "charges": null,
    "charges_comprises": null,
@@ -4776,11 +5080,11 @@
    "code_postal": "4000",
    "quartier": "Liège",
    "province": "Liège",
-   "adresse": "Rue de Gueldre 10",
-   "lat": 50.6439774,
-   "lon": 5.5762622,
-   "etage": 3,
-   "balcon": null,
+   "adresse": "Quai Paul van Hoegaerden 20I/111",
+   "lat": 50.6375879,
+   "lon": 5.5745808,
+   "etage": 20,
+   "balcon": true,
    "parking": null,
    "ascenseur": null,
    "meuble": null,
@@ -4792,10 +5096,10 @@
    "date_publication": null,
    "description": "",
    "photos": [],
-   "contact": "Bel'invest",
+   "contact": "PICARD immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-24T16:40:23+00:00"
   },
   {
@@ -4947,7 +5251,7 @@
    "contact": "WAUCOMONT srl : Visé – Barchon",
    "pro": true,
    "eur_m2": 9.03,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-24T16:40:23+00:00"
   },
   {
@@ -4985,7 +5289,7 @@
    "contact": "Dessy Immo",
    "pro": true,
    "eur_m2": 5.79,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-11-24T16:40:21+00:00"
   },
   {
@@ -5023,7 +5327,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 12.5,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-11-24T16:40:21+00:00"
   },
   {
@@ -5099,7 +5403,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-11-23T16:45:58+00:00"
   },
   {
@@ -5175,7 +5479,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 10.53,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-11-23T16:45:52+00:00"
   },
   {
@@ -5327,7 +5631,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 9.89,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-21T13:51:24+00:00"
   },
   {
@@ -5403,7 +5707,7 @@
    "contact": "Immobilière de la Bruyere",
    "pro": true,
    "eur_m2": 14.21,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:20+00:00"
   },
   {
@@ -5441,7 +5745,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 11.76,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:20+00:00"
   },
   {
@@ -5479,7 +5783,7 @@
    "contact": "5 sur 5 Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:20+00:00"
   },
   {
@@ -5517,7 +5821,7 @@
    "contact": "IMMO LIEGEOIS",
    "pro": true,
    "eur_m2": 10.28,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:20+00:00"
   },
   {
@@ -5555,7 +5859,7 @@
    "contact": "PRIVATE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:35+00:00",
+   "vu_le": "2026-12-16T16:27:38+00:00",
    "vu_le_premier": "2026-11-20T14:33:15+00:00"
   },
   {
@@ -5593,7 +5897,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 18.37,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:08+00:00"
   },
   {
@@ -5631,7 +5935,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 19.05,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:08+00:00"
   },
   {
@@ -5669,7 +5973,7 @@
    "contact": "Zabra Real Estate",
    "pro": true,
    "eur_m2": 14.27,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-20T14:33:08+00:00"
   },
   {
@@ -5707,7 +6011,7 @@
    "contact": "Zabra Real Estate",
    "pro": true,
    "eur_m2": 19.03,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-20T14:33:08+00:00"
   },
   {
@@ -5745,7 +6049,7 @@
    "contact": "Zabra Real Estate",
    "pro": true,
    "eur_m2": 17.82,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-20T14:33:08+00:00"
   },
   {
@@ -5783,7 +6087,7 @@
    "contact": "Immobilière de la Bruyere",
    "pro": true,
    "eur_m2": 14.42,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-20T14:33:08+00:00"
   },
   {
@@ -5897,7 +6201,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 16.25,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-19T14:52:15+00:00"
   },
   {
@@ -5935,7 +6239,7 @@
    "contact": "Immobilière de la Bruyere",
    "pro": true,
    "eur_m2": 9.0,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-18T14:45:26+00:00"
   },
   {
@@ -5973,7 +6277,7 @@
    "contact": "Welcome at Home",
    "pro": true,
    "eur_m2": 9.49,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-18T14:45:26+00:00"
   },
   {
@@ -6049,7 +6353,7 @@
    "contact": "ADK Immo",
    "pro": true,
    "eur_m2": 12.96,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-18T14:45:17+00:00"
   },
   {
@@ -6201,7 +6505,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 19.24,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-18T14:45:05+00:00"
   },
   {
@@ -6239,7 +6543,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-18T14:45:05+00:00"
   },
   {
@@ -6277,7 +6581,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-14T23:49:04+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-11-18T14:45:04+00:00"
   },
   {
@@ -6315,7 +6619,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": 11.36,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-17T15:06:31+00:00"
   },
   {
@@ -6429,7 +6733,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 7.55,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-17T15:06:23+00:00"
   },
   {
@@ -6505,7 +6809,7 @@
    "contact": "Logéa Immobilière",
    "pro": true,
    "eur_m2": 14.55,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-17T15:06:04+00:00"
   },
   {
@@ -6581,7 +6885,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 11.18,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-17T15:06:04+00:00"
   },
   {
@@ -6619,7 +6923,7 @@
    "contact": "SAM GESTION",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-17T15:06:03+00:00"
   },
   {
@@ -6733,7 +7037,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 8.67,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-16T14:13:18+00:00"
   },
   {
@@ -6771,7 +7075,7 @@
    "contact": "Immobilière Crismer",
    "pro": true,
    "eur_m2": 8.39,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-14T12:40:56+00:00"
   },
   {
@@ -6809,7 +7113,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 13.75,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-14T12:40:56+00:00"
   },
   {
@@ -6847,7 +7151,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 14.17,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-14T12:40:49+00:00"
   },
   {
@@ -6885,7 +7189,7 @@
    "contact": "Immobilière Bertrand Huy",
    "pro": true,
    "eur_m2": 14.22,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-14T12:40:49+00:00"
   },
   {
@@ -6923,7 +7227,7 @@
    "contact": "ELISSA Agence Immobilière",
    "pro": true,
    "eur_m2": 10.0,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-14T12:40:49+00:00"
   },
   {
@@ -6999,7 +7303,7 @@
    "contact": "ADK Immo",
    "pro": true,
    "eur_m2": 8.33,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-13T13:35:53+00:00"
   },
   {
@@ -7113,7 +7417,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": 7.38,
-   "vu_le": "2026-12-16T01:42:26+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-11-13T13:35:24+00:00"
   },
   {
@@ -7189,7 +7493,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 9.29,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-12T14:12:20+00:00"
   },
   {
@@ -7265,7 +7569,7 @@
    "contact": "SKYIMMO",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-11-12T14:11:52+00:00"
   },
   {
@@ -7341,7 +7645,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 13.75,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-12T14:11:52+00:00"
   },
   {
@@ -7379,7 +7683,7 @@
    "contact": "ERA Labelimmo",
    "pro": true,
    "eur_m2": 12.16,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-11T13:09:00+00:00"
   },
   {
@@ -7417,7 +7721,7 @@
    "contact": "VICINITY",
    "pro": true,
    "eur_m2": 15.95,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-11-11T13:09:00+00:00"
   },
   {
@@ -7531,7 +7835,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-11-10T13:55:40+00:00"
   },
   {
@@ -7607,7 +7911,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 8.57,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:27:54+00:00",
    "vu_le_premier": "2026-11-10T13:55:40+00:00"
   },
   {
@@ -7721,7 +8025,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 9.5,
-   "vu_le": "2026-12-14T23:49:04+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-11-10T13:55:10+00:00"
   },
   {
@@ -7987,7 +8291,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 8.76,
-   "vu_le": "2026-12-16T01:43:00+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-07T12:03:31+00:00"
   },
   {
@@ -8025,7 +8329,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:00+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-07T12:03:31+00:00"
   },
   {
@@ -8063,7 +8367,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-07T12:03:24+00:00"
   },
   {
@@ -8101,7 +8405,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-07T12:03:15+00:00"
   },
   {
@@ -8139,7 +8443,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-07T12:03:15+00:00"
   },
   {
@@ -8177,7 +8481,7 @@
    "contact": "5 sur 5 Immobilier",
    "pro": true,
    "eur_m2": 15.49,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-11-07T12:03:15+00:00"
   },
   {
@@ -8215,7 +8519,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": 9.08,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-07T12:03:15+00:00"
   },
   {
@@ -8253,7 +8557,7 @@
    "contact": "VICINITY",
    "pro": true,
    "eur_m2": 14.44,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-07T12:03:15+00:00"
   },
   {
@@ -8367,7 +8671,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 8.42,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-11-06T13:25:21+00:00"
   },
   {
@@ -8481,7 +8785,7 @@
    "contact": "Groupe CADimmo",
    "pro": true,
    "eur_m2": 10.77,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-05T13:40:52+00:00"
   },
   {
@@ -8519,7 +8823,7 @@
    "contact": "ADK Immo",
    "pro": true,
    "eur_m2": 11.88,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-05T13:40:52+00:00"
   },
   {
@@ -8557,13 +8861,13 @@
    "contact": "Upstate - Réseau Immobilier",
    "pro": true,
    "eur_m2": 10.67,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-05T13:40:35+00:00"
   },
   {
    "uid": "immoweb:f11fb2c0ba61",
    "source": "immoweb",
-   "titre": "Appartement 1CH à proximité des Guillemins",
+   "titre": "OPTION / Appartement 1CH à proximité des Guillemins",
    "url": "https://www.immoweb.be/fr/annonce/21965881",
    "loyer": 695.0,
    "charges": null,
@@ -8595,7 +8899,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 16.55,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-04T13:26:46+00:00"
   },
   {
@@ -8709,7 +9013,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 9.58,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-04T13:26:29+00:00"
   },
   {
@@ -8747,7 +9051,7 @@
    "contact": "DOR & BLEUS Immobilier",
    "pro": true,
    "eur_m2": 8.48,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-11-04T13:26:29+00:00"
   },
   {
@@ -8899,7 +9203,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 11.11,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-03T13:12:50+00:00"
   },
   {
@@ -8937,7 +9241,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 8.95,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-03T13:12:40+00:00"
   },
   {
@@ -9013,7 +9317,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 9.21,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-03T13:12:40+00:00"
   },
   {
@@ -9089,7 +9393,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": 13.16,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-11-03T13:12:40+00:00"
   },
   {
@@ -9279,7 +9583,7 @@
    "contact": "ACCORD IMMO",
    "pro": true,
    "eur_m2": 10.62,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-03T13:12:29+00:00"
   },
   {
@@ -9317,7 +9621,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 9.04,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-11-03T13:12:29+00:00"
   },
   {
@@ -9507,7 +9811,7 @@
    "contact": "SAM GESTION",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-11-02T14:06:54+00:00"
   },
   {
@@ -9697,7 +10001,7 @@
    "contact": "Artemis Immobilier",
    "pro": true,
    "eur_m2": 7.79,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-10-31T11:23:06+00:00"
   },
   {
@@ -9777,44 +10081,6 @@
    "vu_le_premier": "2026-10-31T11:22:58+00:00"
   },
   {
-   "uid": "immoweb:42b2948cf7be",
-   "source": "immoweb",
-   "titre": "Magnifique appartement contemporain 1 chambre à Beaufays",
-   "url": "https://www.immoweb.be/fr/annonce/21954534",
-   "loyer": 975.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 70,
-   "pieces": null,
-   "chambres": 1,
-   "type_bien": "apartment",
-   "ville": "Chaudfontaine",
-   "code_postal": "4050",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Voie de l'Air Pur 185",
-   "lat": 50.5664236,
-   "lon": 5.6313913,
-   "etage": 0,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "RED sa",
-   "pro": true,
-   "eur_m2": 13.93,
-   "vu_le": "2026-11-01T12:15:31+00:00",
-   "vu_le_premier": "2026-10-30T11:49:50+00:00"
-  },
-  {
    "uid": "immoweb:3ab58ea6261b",
    "source": "immoweb",
    "titre": "Magnifique studio  avec terrasse !",
@@ -9849,7 +10115,7 @@
    "contact": "JNP Immobilier",
    "pro": true,
    "eur_m2": 13.54,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-10-30T11:49:41+00:00"
   },
   {
@@ -9963,7 +10229,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 16.96,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-10-30T11:49:13+00:00"
   },
   {
@@ -10153,7 +10419,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 11.29,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-10-29T11:55:39+00:00"
   },
   {
@@ -10419,7 +10685,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 11.27,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-10-28T11:47:56+00:00"
   },
   {
@@ -10495,7 +10761,7 @@
    "contact": "IMMOMIX",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-10-28T11:47:51+00:00"
   },
   {
@@ -10685,7 +10951,7 @@
    "contact": "We Invest Liège",
    "pro": true,
    "eur_m2": 21.25,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-27T11:13:40+00:00"
   },
   {
@@ -10723,45 +10989,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 8.46,
-   "vu_le": "2026-12-16T01:43:08+00:00",
-   "vu_le_premier": "2026-10-27T11:13:40+00:00"
-  },
-  {
-   "uid": "immoweb:4fc9b40f95a5",
-   "source": "immoweb",
-   "titre": "Superbe appartement 2 chambres avec jardin",
-   "url": "https://www.immoweb.be/fr/annonce/21944603",
-   "loyer": 950.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 103,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "apartment",
-   "ville": "Rocourt",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue de Lantin 132",
-   "lat": 50.6764607,
-   "lon": 5.542525599999999,
-   "etage": 0,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Lux Invest",
-   "pro": true,
-   "eur_m2": 9.22,
-   "vu_le": "2026-11-01T12:15:14+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-27T11:13:40+00:00"
   },
   {
@@ -11103,7 +11331,7 @@
    "contact": "ADK Immo",
    "pro": true,
    "eur_m2": 12.98,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-26T11:48:21+00:00"
   },
   {
@@ -11141,7 +11369,7 @@
    "contact": "Upstate - Réseau Immobilier",
    "pro": true,
    "eur_m2": 20.79,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-10-24T09:57:18+00:00"
   },
   {
@@ -11331,7 +11559,7 @@
    "contact": "ERA Labelimmo",
    "pro": true,
    "eur_m2": 10.63,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-10-24T09:57:15+00:00"
   },
   {
@@ -11369,7 +11597,7 @@
    "contact": "IGIMMO",
    "pro": true,
    "eur_m2": 8.56,
-   "vu_le": "2026-12-14T23:49:04+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-10-24T09:57:14+00:00"
   },
   {
@@ -11521,7 +11749,7 @@
    "contact": "OPTIMUM",
    "pro": true,
    "eur_m2": 8.75,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-23T10:40:27+00:00"
   },
   {
@@ -11559,7 +11787,7 @@
    "contact": "We Invest Liège",
    "pro": true,
    "eur_m2": 10.62,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-10-23T10:40:27+00:00"
   },
   {
@@ -11635,7 +11863,7 @@
    "contact": "PICARD immo",
    "pro": true,
    "eur_m2": 16.3,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-10-22T10:48:21+00:00"
   },
   {
@@ -11825,7 +12053,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 13.98,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-10-21T10:47:19+00:00"
   },
   {
@@ -11901,7 +12129,7 @@
    "contact": "IMMEXPERTS",
    "pro": true,
    "eur_m2": 11.33,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-10-21T10:47:17+00:00"
   },
   {
@@ -11939,7 +12167,7 @@
    "contact": "La Signature - Rocourt et Embourg",
    "pro": true,
    "eur_m2": 10.42,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-10-21T10:47:15+00:00"
   },
   {
@@ -12053,7 +12281,7 @@
    "contact": "Engel & Völkers Liège",
    "pro": true,
    "eur_m2": 13.89,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-20T10:35:26+00:00"
   },
   {
@@ -12091,7 +12319,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 10.13,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-10-20T10:35:26+00:00"
   },
   {
@@ -12129,7 +12357,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 8.0,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-20T10:35:26+00:00"
   },
   {
@@ -12167,7 +12395,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 14.88,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-10-20T10:35:24+00:00"
   },
   {
@@ -12205,7 +12433,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 10.84,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-10-20T10:35:24+00:00"
   },
   {
@@ -12243,7 +12471,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 11.52,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-10-20T10:35:24+00:00"
   },
   {
@@ -12319,7 +12547,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 7.6,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-19T11:29:12+00:00"
   },
   {
@@ -12585,7 +12813,7 @@
    "contact": "Carine Conti",
    "pro": true,
    "eur_m2": 12.6,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-16T10:18:40+00:00"
   },
   {
@@ -12699,7 +12927,7 @@
    "contact": "Location & Gestion",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-11-16T14:13:24+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-15T10:31:22+00:00"
   },
   {
@@ -12775,7 +13003,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": 12.5,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-15T10:31:13+00:00"
   },
   {
@@ -12813,7 +13041,7 @@
    "contact": "DOR & BLEUS Immobilier",
    "pro": true,
    "eur_m2": 15.61,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-10-15T10:31:12+00:00"
   },
   {
@@ -12889,7 +13117,7 @@
    "contact": "IMMOCUBE srl",
    "pro": true,
    "eur_m2": 9.49,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-10-15T10:31:09+00:00"
   },
   {
@@ -12965,7 +13193,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 9.88,
-   "vu_le": "2026-12-14T23:49:04+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-10-15T10:31:09+00:00"
   },
   {
@@ -13193,7 +13421,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 10.92,
-   "vu_le": "2026-11-16T14:13:24+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-13T13:07:47+00:00"
   },
   {
@@ -13307,7 +13535,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 11.53,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-13T13:07:36+00:00"
   },
   {
@@ -13725,7 +13953,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-12T13:48:55+00:00"
   },
   {
@@ -13877,7 +14105,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 9.73,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-10T11:32:17+00:00"
   },
   {
@@ -13915,7 +14143,7 @@
    "contact": "VICINITY",
    "pro": true,
    "eur_m2": 12.09,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-10-10T11:32:17+00:00"
   },
   {
@@ -13953,7 +14181,7 @@
    "contact": "VICINITY",
    "pro": true,
    "eur_m2": 13.29,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-10-10T11:32:17+00:00"
   },
   {
@@ -14029,7 +14257,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 12.14,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-09T12:14:44+00:00"
   },
   {
@@ -14067,7 +14295,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 8.59,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-10-09T12:14:33+00:00"
   },
   {
@@ -14143,7 +14371,7 @@
    "contact": "Bureau d'Affaires F. Lacroix sprl",
    "pro": true,
    "eur_m2": 6.12,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-08T12:25:36+00:00"
   },
   {
@@ -14257,7 +14485,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 11.45,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-10-08T12:25:26+00:00"
   },
   {
@@ -14295,7 +14523,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": 11.25,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-08T12:25:26+00:00"
   },
   {
@@ -14333,7 +14561,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-08T12:25:26+00:00"
   },
   {
@@ -14409,7 +14637,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 28.33,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-08T12:25:26+00:00"
   },
   {
@@ -14523,7 +14751,7 @@
    "contact": "IGG Immo",
    "pro": true,
    "eur_m2": 6.4,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-07T12:15:30+00:00"
   },
   {
@@ -14561,7 +14789,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-10-07T12:15:21+00:00"
   },
   {
@@ -14599,7 +14827,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-10-07T12:15:21+00:00"
   },
   {
@@ -14675,7 +14903,7 @@
    "contact": "Immobilière Bertrand Huy",
    "pro": true,
    "eur_m2": 10.65,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-10-06T12:23:41+00:00"
   },
   {
@@ -14979,7 +15207,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 11.0,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-03T10:47:07+00:00"
   },
   {
@@ -15017,7 +15245,7 @@
    "contact": "Piette Immobilier",
    "pro": true,
    "eur_m2": 8.18,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-10-03T10:47:07+00:00"
   },
   {
@@ -15059,10 +15287,10 @@
    "vu_le_premier": "2026-10-02T11:32:04+00:00"
   },
   {
-   "uid": "immoweb:7e985f4f44b6",
+   "uid": "immoweb:f0456846d326",
    "source": "immoweb",
-   "titre": "En direct avec le propriétaire - Appartement 2 chambreambres",
-   "url": "https://www.immoweb.be/fr/annonce/22036434",
+   "titre": "Appartement à louer - 2 chambres",
+   "url": "https://www.immoweb.be/fr/annonce/21948710",
    "loyer": 920.0,
    "charges": null,
    "charges_comprises": null,
@@ -15090,10 +15318,10 @@
    "date_publication": null,
    "description": "",
    "photos": [],
-   "contact": "Home Invest Belgium sa",
+   "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 11.95,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-02T11:32:04+00:00"
   },
   {
@@ -15321,7 +15549,7 @@
    "contact": "Home Invest Belgium sa",
    "pro": true,
    "eur_m2": 11.0,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-10-01T12:00:09+00:00"
   },
   {
@@ -15359,7 +15587,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-09-30T11:32:00+00:00"
   },
   {
@@ -15473,7 +15701,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-09-30T11:31:49+00:00"
   },
   {
@@ -15549,7 +15777,7 @@
    "contact": "AG Immobilière S.R.L.",
    "pro": true,
    "eur_m2": 14.0,
-   "vu_le": "2026-12-16T01:42:41+00:00",
+   "vu_le": "2026-12-16T16:27:44+00:00",
    "vu_le_premier": "2026-09-29T11:45:34+00:00"
   },
   {
@@ -15739,7 +15967,7 @@
    "contact": "Wafina Sprl",
    "pro": true,
    "eur_m2": 8.96,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-09-28T12:17:11+00:00"
   },
   {
@@ -15929,7 +16157,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-09-28T12:17:00+00:00"
   },
   {
@@ -16005,7 +16233,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 18.94,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-09-26T10:28:20+00:00"
   },
   {
@@ -16043,7 +16271,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": 14.6,
-   "vu_le": "2026-12-16T01:42:26+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-09-26T10:28:17+00:00"
   },
   {
@@ -16081,7 +16309,7 @@
    "contact": "Cap-D Immobilier",
    "pro": true,
    "eur_m2": 14.67,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-09-25T10:46:00+00:00"
   },
   {
@@ -16119,7 +16347,7 @@
    "contact": "ERA Blavier - Liège",
    "pro": true,
    "eur_m2": 8.82,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-09-25T10:45:49+00:00"
   },
   {
@@ -16157,7 +16385,7 @@
    "contact": "Immobilière VANESSE : Oupeye (Vivegnis) - Visé",
    "pro": true,
    "eur_m2": 9.43,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-09-25T10:45:49+00:00"
   },
   {
@@ -16237,10 +16465,10 @@
    "vu_le_premier": "2026-09-24T10:42:50+00:00"
   },
   {
-   "uid": "immoweb:43b7bb123c00",
+   "uid": "immoweb:ba096c25f976",
    "source": "immoweb",
    "titre": "Appartement lumineux 2 chambres au 7e étage à Chênée",
-   "url": "https://www.immoweb.be/fr/annonce/21864249",
+   "url": "https://www.immoweb.be/fr/annonce/22047077",
    "loyer": 800.0,
    "charges": null,
    "charges_comprises": null,
@@ -16271,7 +16499,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": 9.41,
-   "vu_le": "2026-12-16T01:42:26+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-09-24T10:42:47+00:00"
   },
   {
@@ -16955,7 +17183,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-09-15T10:38:37+00:00"
   },
   {
@@ -17031,7 +17259,7 @@
    "contact": "Artemis Immobilier",
    "pro": true,
    "eur_m2": 8.32,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-09-15T10:38:26+00:00"
   },
   {
@@ -17107,7 +17335,7 @@
    "contact": "Engel & Völkers Liège",
    "pro": true,
    "eur_m2": 10.5,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-09-12T09:44:18+00:00"
   },
   {
@@ -17145,7 +17373,7 @@
    "contact": "Spa la Belle",
    "pro": true,
    "eur_m2": 16.25,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-09-11T10:09:49+00:00"
   },
   {
@@ -17335,7 +17563,7 @@
    "contact": "SOGEFIM",
    "pro": true,
    "eur_m2": 18.25,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-09-10T10:13:23+00:00"
   },
   {
@@ -17373,7 +17601,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:54+00:00",
+   "vu_le": "2026-12-16T16:27:50+00:00",
    "vu_le_premier": "2026-09-08T10:14:49+00:00"
   },
   {
@@ -17487,7 +17715,7 @@
    "contact": "Immobilière VANESSE : Oupeye (Vivegnis) - Visé",
    "pro": true,
    "eur_m2": 8.67,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-09-08T10:14:37+00:00"
   },
   {
@@ -17563,7 +17791,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 13.44,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-09-07T10:58:13+00:00"
   },
   {
@@ -17639,7 +17867,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 10.58,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-09-07T10:58:10+00:00"
   },
   {
@@ -17829,7 +18057,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 13.19,
-   "vu_le": "2026-12-14T23:49:37+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-09-05T09:36:56+00:00"
   },
   {
@@ -17981,7 +18209,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 4.87,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-09-04T10:07:16+00:00"
   },
   {
@@ -18095,7 +18323,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 10.49,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-09-03T10:19:05+00:00"
   },
   {
@@ -18209,7 +18437,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 14.71,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-09-01T10:42:47+00:00"
   },
   {
@@ -18361,7 +18589,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 10.0,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-08-28T17:50:52+00:00"
   },
   {
@@ -18399,7 +18627,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": 9.2,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-08-27T17:03:12+00:00"
   },
   {
@@ -18591,44 +18819,6 @@
    "eur_m2": null,
    "vu_le": "2026-11-18T14:45:13+00:00",
    "vu_le_premier": "2026-08-26T06:28:23+00:00"
-  },
-  {
-   "uid": "immoweb:654a8aae653c",
-   "source": "immoweb",
-   "titre": "Studio de Standing",
-   "url": "https://www.immoweb.be/fr/annonce/21912440",
-   "loyer": 500.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": null,
-   "pieces": null,
-   "chambres": 1,
-   "type_bien": "flat studio",
-   "ville": "Seraing",
-   "code_postal": "4100",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Place Du 17 Novembre 8",
-   "lat": 50.6149019,
-   "lon": 5.5096841,
-   "etage": 1,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Home-Gestion SRL",
-   "pro": true,
-   "eur_m2": null,
-   "vu_le": "2026-11-01T12:15:04+00:00",
-   "vu_le_premier": "2026-08-25T06:26:43+00:00"
   },
   {
    "uid": "immoweb:3ae4f5b60226",
@@ -19007,7 +19197,7 @@
    "contact": "START-Immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:01+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-22T06:20:18+00:00"
   },
   {
@@ -19045,7 +19235,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-21T06:26:09+00:00"
   },
   {
@@ -19159,7 +19349,7 @@
    "contact": "SA SOLICO",
    "pro": true,
    "eur_m2": 10.0,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-20T06:25:39+00:00"
   },
   {
@@ -19235,7 +19425,7 @@
    "contact": "Foncium SPRL",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-19T06:24:35+00:00"
   },
   {
@@ -19273,7 +19463,7 @@
    "contact": "IMMO LIEGEOIS",
    "pro": true,
    "eur_m2": 12.22,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-08-19T06:24:34+00:00"
   },
   {
@@ -19349,7 +19539,7 @@
    "contact": "Bureau Nelis",
    "pro": true,
    "eur_m2": 9.26,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-08-18T06:24:28+00:00"
   },
   {
@@ -19463,7 +19653,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:12+00:00",
+   "vu_le": "2026-12-16T16:28:07+00:00",
    "vu_le_premier": "2026-08-16T19:10:11+00:00"
   },
   {
@@ -19501,7 +19691,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 12.21,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:59+00:00",
    "vu_le_premier": "2026-08-16T19:09:58+00:00"
   },
   {
@@ -19539,7 +19729,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-08-16T19:09:25+00:00"
   },
   {
@@ -19577,7 +19767,7 @@
    "contact": "Foncium SPRL",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-08-16T19:09:24+00:00"
   },
   {
@@ -19615,7 +19805,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-11-16T14:13:24+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-08-16T19:09:24+00:00"
   },
   {
@@ -19691,7 +19881,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 7.32,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-08-16T19:09:24+00:00"
   },
   {
@@ -19729,7 +19919,7 @@
    "contact": "Partenaire Immobilier SPRL",
    "pro": true,
    "eur_m2": 14.29,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-08-16T19:09:24+00:00"
   },
   {
@@ -19805,7 +19995,7 @@
    "contact": "Inforim",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:57+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-08-16T19:09:24+00:00"
   },
   {
@@ -19919,14 +20109,14 @@
    "contact": "Immobilière Bertholome",
    "pro": true,
    "eur_m2": 7.19,
-   "vu_le": "2026-12-16T01:42:35+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:23+00:00"
   },
   {
-   "uid": "immoweb:a7527345e416",
+   "uid": "immoweb:cf26569f10be",
    "source": "immoweb",
-   "titre": "SUPERBE DUPLEX À LOUER À LIÈGE",
-   "url": "https://www.immoweb.be/fr/annonce/20354865",
+   "titre": "! COLOCATION ! SUPERBE DUPLEX À LOUER À LIÈGE",
+   "url": "https://www.immoweb.be/fr/annonce/20436963",
    "loyer": 1100.0,
    "charges": null,
    "charges_comprises": null,
@@ -19947,7 +20137,7 @@
    "ascenseur": null,
    "meuble": null,
    "cave": null,
-   "colocation": false,
+   "colocation": true,
    "dpe": null,
    "depot_garantie": null,
    "date_dispo": null,
@@ -19956,8 +20146,8 @@
    "photos": [],
    "contact": "Immobilière Bertholome",
    "pro": true,
-   "eur_m2": 11.83,
-   "vu_le": "2026-12-16T01:42:35+00:00",
+   "eur_m2": null,
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:23+00:00"
   },
   {
@@ -19995,7 +20185,7 @@
    "contact": "SAM GESTION",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-08-16T19:09:23+00:00"
   },
   {
@@ -20033,7 +20223,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:34+00:00",
+   "vu_le": "2026-12-16T16:27:37+00:00",
    "vu_le_premier": "2026-08-16T19:09:23+00:00"
   },
   {
@@ -20147,7 +20337,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20185,7 +20375,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20223,7 +20413,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20261,7 +20451,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20299,7 +20489,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20337,7 +20527,7 @@
    "contact": "IKOAB",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20376,44 +20566,6 @@
    "pro": true,
    "eur_m2": null,
    "vu_le": "2026-11-04T13:26:43+00:00",
-   "vu_le_premier": "2026-08-16T19:09:21+00:00"
-  },
-  {
-   "uid": "immoweb:2501c7a0e0a7",
-   "source": "immoweb",
-   "titre": "Colocation de standing",
-   "url": "https://www.immoweb.be/fr/annonce/21611696",
-   "loyer": 550.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 139,
-   "pieces": null,
-   "chambres": 4,
-   "type_bien": "kot",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Impasse Graindor 3",
-   "lat": 50.6424159,
-   "lon": 5.55878,
-   "etage": 0,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": true,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Welcome at Home",
-   "pro": true,
-   "eur_m2": null,
-   "vu_le": "2026-11-01T12:15:10+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20489,7 +20641,7 @@
    "contact": "START-Immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20527,7 +20679,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 12.0,
-   "vu_le": "2026-12-16T01:43:07+00:00",
+   "vu_le": "2026-12-16T16:28:02+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20565,7 +20717,7 @@
    "contact": "sprl Immo VSM",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:21+00:00"
   },
   {
@@ -20679,7 +20831,7 @@
    "contact": "ECO-IMMO",
    "pro": true,
    "eur_m2": 19.23,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-08-16T19:09:19+00:00"
   },
   {
@@ -20717,7 +20869,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 12.22,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-08-16T19:09:19+00:00"
   },
   {
@@ -20755,7 +20907,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 9.28,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-08-16T19:09:19+00:00"
   },
   {
@@ -20793,7 +20945,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": 12.58,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-08-16T19:09:19+00:00"
   },
   {
@@ -20831,7 +20983,7 @@
    "contact": "START-Immo",
    "pro": true,
    "eur_m2": 28.89,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:19+00:00"
   },
   {
@@ -20869,7 +21021,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 11.88,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:17+00:00"
   },
   {
@@ -20945,7 +21097,7 @@
    "contact": "A & H d'Affnay",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-08-16T19:09:17+00:00"
   },
   {
@@ -21135,7 +21287,7 @@
    "contact": "SOGEFIM",
    "pro": true,
    "eur_m2": 11.89,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21173,7 +21325,7 @@
    "contact": "BLACKREIT MANAGEMENT",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:28:03+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21249,7 +21401,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 14.02,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21287,7 +21439,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 18.78,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21325,7 +21477,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 18.44,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21363,7 +21515,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 21.92,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21401,7 +21553,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 24.29,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21439,7 +21591,7 @@
    "contact": "Easy Estate",
    "pro": true,
    "eur_m2": 11.2,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21515,7 +21667,7 @@
    "contact": "PRIVILINVEST",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21591,7 +21743,7 @@
    "contact": "SAM GESTION",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:06+00:00",
+   "vu_le": "2026-12-16T16:28:00+00:00",
    "vu_le_premier": "2026-08-16T19:09:16+00:00"
   },
   {
@@ -21667,7 +21819,7 @@
    "contact": "Stoler Immo",
    "pro": true,
    "eur_m2": 9.44,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-08-16T19:09:14+00:00"
   },
   {
@@ -21781,7 +21933,7 @@
    "contact": "Mauro Immobilier",
    "pro": true,
    "eur_m2": 8.91,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-08-16T19:09:14+00:00"
   },
   {
@@ -22009,7 +22161,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:08+00:00",
+   "vu_le": "2026-12-16T16:27:56+00:00",
    "vu_le_premier": "2026-08-16T19:09:13+00:00"
   },
   {
@@ -22199,7 +22351,7 @@
    "contact": "I.D.T sprl",
    "pro": true,
    "eur_m2": 9.0,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:13+00:00"
   },
   {
@@ -22237,7 +22389,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 10.45,
-   "vu_le": "2026-12-16T01:42:42+00:00",
+   "vu_le": "2026-12-16T16:27:45+00:00",
    "vu_le_premier": "2026-08-16T19:09:13+00:00"
   },
   {
@@ -22351,7 +22503,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 13.22,
-   "vu_le": "2026-12-16T01:42:38+00:00",
+   "vu_le": "2026-12-16T16:27:41+00:00",
    "vu_le_premier": "2026-08-16T19:09:11+00:00"
   },
   {
@@ -22465,7 +22617,7 @@
    "contact": "Zabra Real Estate",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:39+00:00",
+   "vu_le": "2026-12-16T16:27:43+00:00",
    "vu_le_premier": "2026-08-16T19:09:11+00:00"
   },
   {
@@ -22579,7 +22731,7 @@
    "contact": "SERELIO SRL",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:43:04+00:00",
+   "vu_le": "2026-12-16T16:27:51+00:00",
    "vu_le_premier": "2026-08-16T19:09:11+00:00"
   },
   {
@@ -22655,7 +22807,7 @@
    "contact": "START-Immo",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-16T01:42:44+00:00",
+   "vu_le": "2026-12-16T16:27:47+00:00",
    "vu_le_premier": "2026-08-16T19:09:11+00:00"
   },
   {
@@ -22921,7 +23073,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": 19.33,
-   "vu_le": "2026-12-14T23:49:04+00:00",
+   "vu_le": "2026-12-16T16:27:29+00:00",
    "vu_le_premier": "2026-08-16T19:09:08+00:00"
   },
   {
