@@ -1,10 +1,10 @@
 {
  "meta": {
-  "derniere_maj": "2026-12-29T14:11:02+00:00",
-  "total": 569,
+  "derniere_maj": "2026-12-30T13:20:54+00:00",
+  "total": 559,
   "loyer_plafond_collecte": 1400,
   "par_source": {
-   "immoweb": 569
+   "immoweb": 570
   },
   "par_ville": {
    "Liège": 384,
@@ -18,9 +18,9 @@
    "Chaudfontaine": 8,
    "Luik": 6,
    "Tilff": 6,
+   "Fléron": 5,
    "Ougrée": 5,
    "Trooz": 4,
-   "Fléron": 4,
    "Oupeye": 4,
    "Grâce-Hollogne": 4,
    "Jupille-Sur-Meuse": 3,
@@ -43,10 +43,48 @@
    "Vaux-Sous-Olne": 1,
    "Glain": 1
   },
-  "avec_position": 550,
+  "avec_position": 551,
   "colocations": 78
  },
  "listings": [
+  {
+   "uid": "immoweb:701ddc79c21c",
+   "source": "immoweb",
+   "titre": "APPARTEMENT NEUF 95m² - 2 CHAMBRES - PEB A - ROMSÉE",
+   "url": "https://www.immoweb.be/fr/annonce/21890161",
+   "loyer": 1195.0,
+   "charges": null,
+   "charges_comprises": null,
+   "surface": 95,
+   "pieces": null,
+   "chambres": 2,
+   "type_bien": "apartment",
+   "ville": "Fléron",
+   "code_postal": "4624",
+   "quartier": "Liège",
+   "province": "Liège",
+   "adresse": "Rue de Wérister 7",
+   "lat": 50.61343979999999,
+   "lon": 5.6672386,
+   "etage": 0,
+   "balcon": null,
+   "parking": null,
+   "ascenseur": null,
+   "meuble": null,
+   "cave": null,
+   "colocation": false,
+   "dpe": null,
+   "depot_garantie": null,
+   "date_dispo": null,
+   "date_publication": null,
+   "description": "",
+   "photos": [],
+   "contact": "HOMUP",
+   "pro": true,
+   "eur_m2": 12.58,
+   "vu_le": "2026-12-30T13:20:54+00:00",
+   "vu_le_premier": "2026-12-30T13:20:54+00:00"
+  },
   {
    "uid": "immoweb:e8d66671ef36",
    "source": "immoweb",
@@ -538,7 +576,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 9.73,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-24T12:55:41+00:00"
   },
   {
@@ -614,7 +652,7 @@
    "contact": "WAUCOMONT srl : Visé – Barchon",
    "pro": true,
    "eur_m2": 6.44,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-12-23T12:51:31+00:00"
   },
   {
@@ -652,7 +690,7 @@
    "contact": "ERA Blavier - Liège",
    "pro": true,
    "eur_m2": 6.54,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-23T12:51:06+00:00"
   },
   {
@@ -880,7 +918,7 @@
    "contact": "SAM GESTION",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-22T13:08:43+00:00"
   },
   {
@@ -918,7 +956,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": 8.5,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-22T13:08:43+00:00"
   },
   {
@@ -1070,7 +1108,7 @@
    "contact": "Groupe CADimmo",
    "pro": true,
    "eur_m2": 9.15,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-19T11:12:20+00:00"
   },
   {
@@ -1108,7 +1146,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": 8.5,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-19T11:12:20+00:00"
   },
   {
@@ -1222,7 +1260,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": 6.71,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-19T11:12:10+00:00"
   },
   {
@@ -1298,7 +1336,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 10.48,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-18T11:44:29+00:00"
   },
   {
@@ -1792,7 +1830,7 @@
    "contact": "Honesty Liege - 7 bureaux proches de chez vous",
    "pro": true,
    "eur_m2": 9.95,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-12-16T01:43:12+00:00"
   },
   {
@@ -1830,7 +1868,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 13.44,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-12-16T01:43:12+00:00"
   },
   {
@@ -1906,7 +1944,7 @@
    "contact": "SCHMIDTIMMO",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-16T01:42:38+00:00"
   },
   {
@@ -2210,7 +2248,7 @@
    "contact": "Immobilière Bertrand Huy",
    "pro": true,
    "eur_m2": 10.0,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -2248,7 +2286,7 @@
    "contact": "Mirror Immobilier",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -2286,7 +2324,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-14T23:49:04+00:00"
   },
   {
@@ -2742,7 +2780,7 @@
    "contact": "HORIZON GROUPE",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-11T22:37:14+00:00"
   },
   {
@@ -2780,7 +2818,7 @@
    "contact": "Saphir Invest SRL",
    "pro": true,
    "eur_m2": 6.94,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-12-10T21:36:54+00:00"
   },
   {
@@ -3122,7 +3160,7 @@
    "contact": "La Signature - Rocourt et Embourg",
    "pro": true,
    "eur_m2": 7.0,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-12-08T17:24:23+00:00"
   },
   {
@@ -3198,7 +3236,7 @@
    "contact": "HOMUP",
    "pro": true,
    "eur_m2": 11.67,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-12-07T17:49:46+00:00"
   },
   {
@@ -4414,7 +4452,7 @@
    "contact": "Immobilière Stalport",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-12-02T00:40:15+00:00"
   },
   {
@@ -6200,7 +6238,7 @@
    "contact": "Honesty Liege - 7 bureaux proches de chez vous",
    "pro": true,
    "eur_m2": 10.74,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-24T16:40:34+00:00"
   },
   {
@@ -6732,7 +6770,7 @@
    "contact": "Bourse Gestion Immobilière",
    "pro": true,
    "eur_m2": 12.5,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-24T16:40:21+00:00"
   },
   {
@@ -7910,7 +7948,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 19.24,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-18T14:45:05+00:00"
   },
   {
@@ -8442,7 +8480,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 8.67,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-16T14:13:18+00:00"
   },
   {
@@ -9050,7 +9088,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 13.75,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-12T14:11:52+00:00"
   },
   {
@@ -9430,7 +9468,7 @@
    "contact": "Avimmo",
    "pro": true,
    "eur_m2": 9.5,
-   "vu_le": "2026-12-29T14:10:23+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-10T13:55:10+00:00"
   },
   {
@@ -10612,44 +10650,6 @@
    "vu_le_premier": "2026-11-03T13:12:40+00:00"
   },
   {
-   "uid": "immoweb:e807630452c5",
-   "source": "immoweb",
-   "titre": "Appartement 1 chambre",
-   "url": "https://www.immoweb.be/fr/annonce/21960669",
-   "loyer": 690.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 43,
-   "pieces": null,
-   "chambres": 1,
-   "type_bien": "apartment",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue Fabry 37",
-   "lat": 50.6301995,
-   "lon": 5.5658,
-   "etage": 1,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "TREVI LIEGE",
-   "pro": true,
-   "eur_m2": 16.05,
-   "vu_le": "2026-11-15T13:07:31+00:00",
-   "vu_le_premier": "2026-11-03T13:12:40+00:00"
-  },
-  {
    "uid": "immoweb:70f6e1debcc6",
    "source": "immoweb",
    "titre": "Appartement une chambre de standing",
@@ -10726,44 +10726,6 @@
    "vu_le_premier": "2026-11-03T13:12:35+00:00"
   },
   {
-   "uid": "immoweb:4d96611d1766",
-   "source": "immoweb",
-   "titre": "Rez de jardin 1 ch",
-   "url": "https://www.immoweb.be/fr/annonce/21962355",
-   "loyer": 950.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 98,
-   "pieces": null,
-   "chambres": 1,
-   "type_bien": "ground floor",
-   "ville": "Seraing",
-   "code_postal": "4100",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue Bouteille 24",
-   "lat": 50.5863356,
-   "lon": 5.5038997,
-   "etage": 0,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Liboy Lejeune & BR associés.",
-   "pro": true,
-   "eur_m2": 9.69,
-   "vu_le": "2026-11-15T13:07:12+00:00",
-   "vu_le_premier": "2026-11-03T13:12:29+00:00"
-  },
-  {
    "uid": "immoweb:1a023fb96515",
    "source": "immoweb",
    "titre": "Duplex/triplex",
@@ -10798,7 +10760,7 @@
    "contact": "ACCORD IMMO",
    "pro": true,
    "eur_m2": 10.62,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-11-03T13:12:29+00:00"
   },
   {
@@ -11068,44 +11030,6 @@
    "vu_le_premier": "2026-11-02T14:06:34+00:00"
   },
   {
-   "uid": "immoweb:704f86b992cc",
-   "source": "immoweb",
-   "titre": "Appartement 2 chambres avec terrasse et parking",
-   "url": "https://www.immoweb.be/fr/annonce/21956323",
-   "loyer": 900.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 85,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "apartment",
-   "ville": "Saint-Nicolas",
-   "code_postal": "4420",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Chantraine 158",
-   "lat": 50.6336682,
-   "lon": 5.511392,
-   "etage": 1,
-   "balcon": true,
-   "parking": true,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Bureau d'Affaires F. Lacroix sprl",
-   "pro": true,
-   "eur_m2": 10.59,
-   "vu_le": "2026-11-15T13:07:30+00:00",
-   "vu_le_premier": "2026-10-31T11:23:28+00:00"
-  },
-  {
    "uid": "immoweb:b94eed5adf1c",
    "source": "immoweb",
    "titre": "Appartement 1 chambre en face de la Grand Poste",
@@ -11293,44 +11217,6 @@
    "pro": true,
    "eur_m2": 13.54,
    "vu_le": "2026-12-20T11:21:17+00:00",
-   "vu_le_premier": "2026-10-30T11:49:41+00:00"
-  },
-  {
-   "uid": "immoweb:4cd44886e3fc",
-   "source": "immoweb",
-   "titre": "MAISON ST NICOLAS - 2 CH - JARDIN - LUMINEUX - PLAIN PIED",
-   "url": "https://www.immoweb.be/fr/annonce/21952490",
-   "loyer": 850.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 43,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "house",
-   "ville": "Saint-Nicolas",
-   "code_postal": "4420",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue Voie des Vaux 315",
-   "lat": 50.6324054,
-   "lon": 5.5083445,
-   "etage": null,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "SKYIMMO",
-   "pro": true,
-   "eur_m2": 19.77,
-   "vu_le": "2026-11-15T13:07:30+00:00",
    "vu_le_premier": "2026-10-30T11:49:41+00:00"
   },
   {
@@ -11558,7 +11444,7 @@
    "contact": "Liboy Lejeune & BR associés.",
    "pro": true,
    "eur_m2": 11.29,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-10-29T11:55:39+00:00"
   },
   {
@@ -11748,7 +11634,7 @@
    "contact": "IMMOMIX",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-10-28T11:47:51+00:00"
   },
   {
@@ -12812,7 +12698,7 @@
    "contact": "IMMEXPERTS",
    "pro": true,
    "eur_m2": 11.33,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-10-21T10:47:17+00:00"
   },
   {
@@ -12850,7 +12736,7 @@
    "contact": "La Signature - Rocourt et Embourg",
    "pro": true,
    "eur_m2": 10.42,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-10-21T10:47:15+00:00"
   },
   {
@@ -13040,7 +12926,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 14.88,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-10-20T10:35:24+00:00"
   },
   {
@@ -13078,7 +12964,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 10.84,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-10-20T10:35:24+00:00"
   },
   {
@@ -13118,44 +13004,6 @@
    "eur_m2": 11.52,
    "vu_le": "2026-12-23T12:51:25+00:00",
    "vu_le_premier": "2026-10-20T10:35:24+00:00"
-  },
-  {
-   "uid": "immoweb:8b3dc4cd47b3",
-   "source": "immoweb",
-   "titre": "Appartement 2ch à louer à Esneux",
-   "url": "https://www.immoweb.be/fr/annonce/21925354",
-   "loyer": 850.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 76,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "apartment",
-   "ville": "Esneux",
-   "code_postal": "4130",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue du Laveu 12",
-   "lat": 50.5470812,
-   "lon": 5.5924463,
-   "etage": 0,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "SCHMIDTIMMO",
-   "pro": true,
-   "eur_m2": 11.18,
-   "vu_le": "2026-11-15T13:07:01+00:00",
-   "vu_le_premier": "2026-10-20T10:35:21+00:00"
   },
   {
    "uid": "immoweb:7987fdb0f78a",
@@ -14446,7 +14294,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 8.59,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-10-09T12:14:33+00:00"
   },
   {
@@ -15016,7 +14864,7 @@
    "contact": "Immobilière Bertrand Huy",
    "pro": true,
    "eur_m2": 10.65,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-10-06T12:23:41+00:00"
   },
   {
@@ -16118,7 +15966,7 @@
    "contact": "ERA Blavier - Liège",
    "pro": true,
    "eur_m2": 8.82,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-09-25T10:45:49+00:00"
   },
   {
@@ -16272,44 +16120,6 @@
    "eur_m2": 9.41,
    "vu_le": "2026-12-23T12:50:56+00:00",
    "vu_le_premier": "2026-09-24T10:42:47+00:00"
-  },
-  {
-   "uid": "immoweb:d0eeee84ec23",
-   "source": "immoweb",
-   "titre": "OPTION OPTION OPTION Bel et lumineux appartement 3 chambres",
-   "url": "https://www.immoweb.be/fr/annonce/21862111",
-   "loyer": 975.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 112,
-   "pieces": null,
-   "chambres": 3,
-   "type_bien": "apartment",
-   "ville": "Chaudfontaine",
-   "code_postal": "4051",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "rue Joseph Wauters 11",
-   "lat": 50.6049049,
-   "lon": 5.6294122,
-   "etage": 3,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "TREVI LIEGE",
-   "pro": true,
-   "eur_m2": 8.71,
-   "vu_le": "2026-11-15T13:07:38+00:00",
-   "vu_le_premier": "2026-09-23T10:26:47+00:00"
   },
   {
    "uid": "immoweb:9666c3974728",
@@ -16650,7 +16460,7 @@
    "contact": "TREVI LIEGE",
    "pro": true,
    "eur_m2": 10.11,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-09-15T10:38:26+00:00"
   },
   {
@@ -17148,44 +16958,6 @@
    "vu_le_premier": "2026-09-07T10:58:13+00:00"
   },
   {
-   "uid": "immoweb:fc02d3d47de6",
-   "source": "immoweb",
-   "titre": "LIÈGE CENTRE – APPARTEMENT 2 CHAMBRES DE ± 70 M² – SITUATION",
-   "url": "https://www.immoweb.be/fr/annonce/21819897",
-   "loyer": 800.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 73,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "apartment",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue Lambert Lebegue 26",
-   "lat": 50.6409785,
-   "lon": 5.5641031,
-   "etage": 1,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Immobilière Renato Mammo sprl",
-   "pro": true,
-   "eur_m2": 10.96,
-   "vu_le": "2026-11-15T13:07:34+00:00",
-   "vu_le_premier": "2026-09-07T10:58:13+00:00"
-  },
-  {
    "uid": "immoweb:3f7849f67410",
    "source": "immoweb",
    "titre": "Superbe appartement rénové au milieu d'un Parc arboré",
@@ -17220,7 +16992,7 @@
    "contact": "Immo Synergie",
    "pro": true,
    "eur_m2": 10.58,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-09-07T10:58:10+00:00"
   },
   {
@@ -17452,44 +17224,6 @@
    "vu_le_premier": "2026-09-05T09:36:53+00:00"
   },
   {
-   "uid": "immoweb:f3f5804006fb",
-   "source": "immoweb",
-   "titre": "Charmant duplex au cœur de la rue en Neuvice",
-   "url": "https://www.immoweb.be/fr/annonce/21814709",
-   "loyer": 850.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 100,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "duplex",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "En Neuvice 42",
-   "lat": 50.6448245,
-   "lon": 5.577128399999999,
-   "etage": 1,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "Stoler Immo",
-   "pro": true,
-   "eur_m2": 8.5,
-   "vu_le": "2026-11-15T13:07:34+00:00",
-   "vu_le_premier": "2026-09-04T10:07:17+00:00"
-  },
-  {
    "uid": "immoweb:e0de64850656",
    "source": "immoweb",
    "titre": "Maison rénovée en 2021 / 3 CH + possibilité garage",
@@ -17600,7 +17334,7 @@
    "contact": "Immobilière Ciccateri",
    "pro": true,
    "eur_m2": 10.49,
-   "vu_le": "2026-12-29T14:10:34+00:00",
+   "vu_le": "2026-12-30T13:20:47+00:00",
    "vu_le_premier": "2026-09-03T10:19:05+00:00"
   },
   {
@@ -17866,7 +17600,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": 9.2,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-08-27T17:03:12+00:00"
   },
   {
@@ -18020,44 +17754,6 @@
    "eur_m2": null,
    "vu_le": "2026-12-29T14:10:42+00:00",
    "vu_le_premier": "2026-08-26T06:28:23+00:00"
-  },
-  {
-   "uid": "immoweb:b5dadf3e59e0",
-   "source": "immoweb",
-   "titre": "Studio idéalement situé",
-   "url": "https://www.immoweb.be/fr/annonce/21894324",
-   "loyer": 550.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 35,
-   "pieces": null,
-   "chambres": 0,
-   "type_bien": "flat studio",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Montagne Sainte-Walburge 6",
-   "lat": 50.6491299,
-   "lon": 5.568340699999999,
-   "etage": 0,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "ELISSA Agence Immobilière",
-   "pro": true,
-   "eur_m2": 15.71,
-   "vu_le": "2026-11-15T13:07:25+00:00",
-   "vu_le_premier": "2026-08-25T06:26:43+00:00"
   },
   {
    "uid": "immoweb:34d29b7b5f50",
@@ -18664,7 +18360,7 @@
    "contact": "RED sa",
    "pro": true,
    "eur_m2": null,
-   "vu_le": "2026-12-29T14:10:59+00:00",
+   "vu_le": "2026-12-30T13:20:54+00:00",
    "vu_le_premier": "2026-08-16T19:10:11+00:00"
   },
   {
@@ -20872,44 +20568,6 @@
    "vu_le_premier": "2026-08-16T19:09:13+00:00"
   },
   {
-   "uid": "immoweb:2031c3801607",
-   "source": "immoweb",
-   "titre": "Rez de chaussée 1 chambre avec terrasse et jardin",
-   "url": "https://www.immoweb.be/fr/annonce/21961589",
-   "loyer": 700.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 60,
-   "pieces": null,
-   "chambres": 1,
-   "type_bien": "apartment",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue Bidaut 94",
-   "lat": 50.6433495,
-   "lon": 5.5552018,
-   "etage": 0,
-   "balcon": true,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "ACCORD IMMO",
-   "pro": true,
-   "eur_m2": 11.67,
-   "vu_le": "2026-11-15T13:07:31+00:00",
-   "vu_le_premier": "2026-08-16T19:09:13+00:00"
-  },
-  {
    "uid": "immoweb:db0b06c06ec5",
    "source": "immoweb",
    "titre": "Appartement 3 chambres à louer – Rue Louvrex",
@@ -21021,44 +20679,6 @@
    "pro": true,
    "eur_m2": 10.45,
    "vu_le": "2026-12-18T11:44:34+00:00",
-   "vu_le_premier": "2026-08-16T19:09:13+00:00"
-  },
-  {
-   "uid": "immoweb:678f3be97fee",
-   "source": "immoweb",
-   "titre": "Parc privatif - PEB B - bon état !!",
-   "url": "https://www.immoweb.be/fr/annonce/21906779",
-   "loyer": 895.0,
-   "charges": null,
-   "charges_comprises": null,
-   "surface": 70,
-   "pieces": null,
-   "chambres": 2,
-   "type_bien": "apartment",
-   "ville": "Liège",
-   "code_postal": "4000",
-   "quartier": "Liège",
-   "province": "Liège",
-   "adresse": "Rue Saint-Gilles 343",
-   "lat": 50.6336905,
-   "lon": 5.5531986,
-   "etage": 9,
-   "balcon": null,
-   "parking": null,
-   "ascenseur": null,
-   "meuble": null,
-   "cave": null,
-   "colocation": false,
-   "dpe": null,
-   "depot_garantie": null,
-   "date_dispo": null,
-   "date_publication": null,
-   "description": "",
-   "photos": [],
-   "contact": "RED sa",
-   "pro": true,
-   "eur_m2": 12.79,
-   "vu_le": "2026-11-15T13:07:25+00:00",
    "vu_le_premier": "2026-08-16T19:09:13+00:00"
   },
   {
